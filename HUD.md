@@ -1,4 +1,4 @@
-# Aliases
+## Aliases
 
 Aliases are nicknames for command strings that are very versatile, and can be used to do a variety of things. p4sshud uses aliases to accomplish many tasks.
 
@@ -25,3 +25,11 @@ manndamm (map pass_MannDamm_a15)
 colosseum2 (map pass_colosseum2_a16)
 greenhouse (map pass_greenhouse_a21)
 ```
+
+## HUD Options
+
+On the main menu is a button named HUD Options. You can change any setting you want here **EXCEPT FOR THE FOLLOWING**
+* Match Status Style (MUST BE BIG)
+* Enabling Closed Captions (does not work due to issues with demo viewing)
+
+You can change HUD Player Health warning but do note that 50 is set to a custom value (25% at the moment) so you may not get the results you expect.
